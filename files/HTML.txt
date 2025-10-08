@@ -1,0 +1,22 @@
+HyperText Markup Language, or HTML, is the standard markup language used to structure and display content on the web. It is not a programming language, but a markup language that uses tags to annotate text, images, and other elements so that web browsers can interpret and render them as a web page. HTML is often combined with other languages like Cascading Style Sheets (CSS) for styling and JavaScript for interactivity. 
+Key concepts
+HTML elements: The building blocks of a web page, which are created using tags.
+Tags: Keywords enclosed in angle brackets (<>) that define HTML elements. Most tags have an opening (<p>) and closing (</p>) tag, while some are self-closing, or "empty," like <img> and <br>.
+Attributes: Found inside the opening tag, attributes provide additional information about an element and modify its behavior or appearance. For example, <img src="image.jpg" alt="Description of the image">. 
+Document structure
+A basic HTML document is organized with a standard structure: 
+<!DOCTYPE html>: Declares the document type and version of HTML.
+<html>: The root element that contains all other HTML elements.
+<head>: Contains metadata about the page that is not visible to the user, such as the title and links to CSS files.
+<body>: Contains all the visible content of the web page, including text, images, and links. 
+Common HTML elements
+Headings (<h1> to <h6>): Used to define titles and subtitles, structuring the content hierarchically.
+Paragraphs (<p>): Used to define a block of text.
+Links (<a>): Creates a hyperlink to another web page or resource. The href attribute specifies the destination URL.
+Images (<img>): Embeds an image into the document. The src attribute specifies the image's source file.
+Lists (<ul>, <ol>, and <li>): Used to create unordered (bulleted) lists or ordered (numbered) lists. 
+Function and use cases
+Web page development: As the foundation of web development, HTML is used to structure the layout and content of every web page.
+Web applications: When combined with CSS and JavaScript, HTML is used to build complex and interactive web applications.
+Navigation: HTML's hypertext functionality allows for the creation of links that enable users to navigate between different web pages.
+Mobile app development: HTML5 can be used with various frameworks to create mobile applications for iOS and Android. 
